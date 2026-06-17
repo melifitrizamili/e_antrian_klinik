@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "683343060699",
+    "project_id": "e-antrian-klinik",
+    "storage_bucket": "e-antrian-klinik.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:683343060699:android:5c85b66a9b58d41f51f6fe",
+        "android_client_info": {
+          "package_name": "com.example.e_antrian_klinik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_eFn8fdF_ZCTX6EFF_ekQj7soHhJroII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

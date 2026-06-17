@@ -1,0 +1,42 @@
+name: e_antrian_klinik
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.1.5+1
+
+  # Date Formatting (WAJIB UNTUK RIWAYAT)
+  intl: ^0.19.0
+
+  # Font
+  google_fonts: ^8.1.0
+
+  # Notification & TTS
+  flutter_local_notifications: ^17.0.0
+  flutter_tts: ^4.2.5
+  shared_preferences: ^2.5.5
+
+  # Firebase & Scanner
+  firebase_core: ^3.15.2
+  cloud_firestore: ^5.4.4
+  firebase_auth: ^5.7.0
+  mobile_scanner: ^7.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
